@@ -1,13 +1,13 @@
 # Summer 2027 engineering internships in the US
 
-Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 72. Each role opens its job page on FoundRole.
+Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 70. Each role opens its job page on FoundRole.
 
-## Browse 72 jobs by category
+## Browse 70 jobs by category
 
 - [Electrical and hardware](#electrical-and-hardware): 14
 - [Mechanical](#mechanical): 9
-- [Civil and structural](#civil-and-structural): 14
-- [Other engineering](#other-engineering): 35
+- [Civil and structural](#civil-and-structural): 15
+- [Other engineering](#other-engineering): 32
 
 ## More on FoundRole
 
@@ -24,6 +24,7 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo](https://www.foundrole.com/jobs/application-specific-integrated-circut-engineer-intern-at-amazon-01a26300-56a3-7599-a0eb-769e786e82d2?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Amazon | San Diego, CA | $110.3K/yr | 2026-12-10 |
 | [2027 H/W Electronics Engineering Intern – Apopka FL](https://www.foundrole.com/jobs/h-w-electronics-engineering-intern-at-northrop-grumman-01a25e7d-0ed7-75b5-b498-b8d5fe4619d9?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Northrop Grumman | Apopka, FL | $18.5/hr - $33.5/hr | 2026-12-10 |
 | [Electrical Engineering Intern](https://www.foundrole.com/jobs/electrical-engineering-intern-at-new-york-power-authority-01a1b996-b9e3-7ac7-be99-f7ce9283e9dd?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | New York Power Authority | Lewiston, NY | $16.5/hr | 2026-12-06 |
 | [Electrical Engineering Intern](https://www.foundrole.com/jobs/electrical-engineering-intern-at-new-york-power-authority-01a1b996-b9e5-7af7-889b-d23d2030baf6?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | New York Power Authority | Astoria, IL | $18/hr | 2026-12-06 |
@@ -37,7 +38,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Electrical Engineering Assistant-Intern](https://www.foundrole.com/jobs/electrical-engineering-assistant-intern-at-lincoln-electric-01a1f9d5-c986-727c-a841-7c11165268ba?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lincoln Electric | Coldwater, OH | $16/hr - $24/hr | 2026-11-28 |
 | [Electrical Design Intern Engineer -Hardware](https://www.foundrole.com/jobs/electrical-design-intern-engineer-hardware-at-general-dynamics-mission-systems-01a22480-d4f2-7d16-a2b2-62c975ffc5bc?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | General Dynamics Mission Systems | Pittsfield, MA | $26/hr - $29.25/hr | 2026-11-28 |
 | [Electrical Engineer Intern](https://www.foundrole.com/jobs/electrical-engineer-intern-at-l3harris-technologies-01a0f27e-eed2-7af7-9d9c-81bbb162dfe3?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | L3Harris Technologies | Clifton, NJ | $25.5/hr - $48/hr | 2026-11-27 |
-| [FPGA Engineer (Security Focus) - Intern](https://www.foundrole.com/jobs/fpga-engineer-intern-at-lockheed-martin-01a2141a-012c-722a-8c24-1ec110933b3a?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Owego, NY | $20.14/hr - $28.15/hr | 2026-11-25 |
 
 ## Mechanical
 
@@ -57,6 +57,7 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Structural Engineering Intern (Part-Time)](https://www.foundrole.com/jobs/structural-engineering-intern-at-fluor-01a2627e-5ef1-7199-b088-2b9969944009?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Fluor | Aliso Viejo, CA | $42K/yr - $72K/yr | 2026-12-10 |
 | [Civil Engineering Intern - Land Development](https://www.foundrole.com/jobs/civil-engineering-intern-land-development-at-kimley-horn-01a257da-d89e-7297-9077-d63681c2f8ab?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Kimley-Horn | Apple Valley, MN | $28/hr - $29/hr | 2026-12-08 |
 | [Civil Engineering Intern - Renewable Energy](https://www.foundrole.com/jobs/civil-engineering-intern-renewable-energy-at-kimley-horn-01a257da-d89d-7ad1-a01f-8af7a22f898a?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Kimley-Horn | Eden Prairie, MN | $28/hr - $29/hr | 2026-12-08 |
 | [Civil Engineering Intern](https://www.foundrole.com/jobs/civil-engineering-intern-at-kimley-horn-01a0b184-d0ac-7283-9921-6c6e8f222fc9?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Kimley-Horn | Sacramento, CA | $30/hr - $31/hr | 2026-12-07 |
@@ -76,8 +77,9 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Summer 2027 Database Platform Engineering Site Reliability Engineering \| SRE \| Internship](https://www.foundrole.com/jobs/sre-internship-at-t-mobile-01a2637d-feeb-7a4e-accc-a3e0ca802ef0?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | T-Mobile | Atlanta, GA | $27/hr - $50/hr | 2026-12-11 |
+| [SDS Engineering and Store Delivery Improvement Intern](https://www.foundrole.com/jobs/sds-engineering-store-delivery-improvement-intern-at-sheetz-01a261c1-f53e-7be2-ac98-dd67040fd8f3?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Sheetz | Findlay, OH | $17.5/hr - $22.5/hr | 2026-12-10 |
 | [2027 Systems Engineering Intern – Apopka FL](https://www.foundrole.com/jobs/systems-engineering-intern-at-northrop-grumman-01a25e7d-0ed6-7695-bbf8-24bc855a9952?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Northrop Grumman | Apopka, FL | $18.5/hr - $33.5/hr | 2026-12-10 |
-| [Engineering Intern](https://www.foundrole.com/jobs/engineering-intern-at-veolia-north-america-01a257b2-018e-7f27-836e-7a7c96e52337?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Veolia North America | West Orange, TX | $20/hr - $25/hr | 2026-12-08 |
 | [Process Engineering Intern](https://www.foundrole.com/jobs/process-engineering-intern-at-veolia-north-america-01a257b2-0191-77d4-9788-7b7981c7c331?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Veolia North America | Minnetonka, MN | $21.32/hr - $24.21/hr | 2026-12-08 |
 | [Field Engineer Internship 2027](https://www.foundrole.com/jobs/field-engineer-internship-at-pcl-construction-01a21c82-fb28-7394-9d54-08130de5f32b?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | PCL Construction | Denver, CO | $22/hr - $28/hr | 2026-12-08 |
 | [Intern/Co-op, Engineering](https://www.foundrole.com/jobs/intern-co-op-engineering-at-bowman-consulting-01a25328-7296-7ceb-9424-d16d9d093769?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Bowman Consulting | Boston, MA | $17.22/hr - $20.67/hr | 2026-12-07 |
@@ -107,10 +109,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Materials & Processes Engineering Intern (Orange, VA)](https://www.foundrole.com/jobs/materials-and-processes-engineering-intern-at-l3harris-technologies-01a0b3c9-ae48-7e4d-87b9-2cf5f4fb2fa7?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | L3Harris Technologies | Orange, VA | $22/hr - $40.5/hr | 2026-11-28 |
 | [2027 Summer Intern: Engineering - Product](https://www.foundrole.com/jobs/summer-intern-engineering-product-at-hubbell-01a0b3c9-8c44-79f4-acae-7b3e679dd3e0?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Hubbell | Broken Arrow, OK | $22.5/hr - $29/hr | 2026-11-28 |
 | [Intern, Product Engineering](https://www.foundrole.com/jobs/intern-product-engineering-at-betanxt-01a21dd7-6383-79e9-a5a6-45102ae27d46?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | BetaNXT | Cary, NC | $25/hr | 2026-11-27 |
-| [Illumination Engineering Intern (Summer 2027)](https://www.foundrole.com/jobs/illumination-engineering-intern-at-acuity-brands-01a1a58c-fa42-797d-b6ac-642381c6b72f?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Acuity Brands | Wheat Ridge, CO | $25/hr | 2026-11-27 |
-| [Summer Intern - Nuclear Safety Engineer](https://www.foundrole.com/jobs/summer-intern-nuclear-safety-engineer-at-westinghouse-electric-company-01a13222-68d4-75b5-9f92-7404261329d9?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Westinghouse Electric Company | Burr Ridge, IL | $25.4/hr - $29/hr | 2026-11-26 |
-| [Engineer Co-op May 2027- Multiple U.S Locations](https://www.foundrole.com/jobs/engineer-co-op-multiple-us-locations-at-cargill-01a0b3c6-4da8-72c0-9f9b-eceeb295e100?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Cargill | Minneapolis, MN | $25.7/hr - $35.5/hr | 2026-11-26 |
-| [Supply Chain Engineer Internship - Summer 2027](https://www.foundrole.com/jobs/supply-chain-engineer-internship-at-vital-lyfe-01a21652-5ecc-7b3e-b28f-617794961782?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Vital Lyfe | Los Angeles, CA | $28/hr - $30/hr | 2026-11-25 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships), a job search service. A bot updates this list from employers' own career sites.
 
