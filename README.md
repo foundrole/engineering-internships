@@ -1,13 +1,13 @@
 # Summer 2027 engineering internships in the US
 
-Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 78. Each role opens its job page on FoundRole.
+Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 70. Each role opens its job page on FoundRole.
 
-## Browse 78 jobs by category
+## Browse 70 jobs by category
 
-- [Electrical and hardware](#electrical-and-hardware): 14
+- [Electrical and hardware](#electrical-and-hardware): 12
 - [Mechanical](#mechanical): 6
-- [Civil and structural](#civil-and-structural): 14
-- [Other engineering](#other-engineering): 44
+- [Civil and structural](#civil-and-structural): 10
+- [Other engineering](#other-engineering): 42
 
 ## More on FoundRole
 
@@ -25,7 +25,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | [Test Engineering Intern (Electrical Test)](https://www.foundrole.com/jobs/test-engineering-intern-electrical-test-at-crane-company-01a27e1d-2328-7914-8559-21c3178d0287?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Crane Company | Burbank, CA | $26/hr - $31/hr | 2026-12-16 |
-| [Hardware Engineering Intern](https://www.foundrole.com/jobs/hardware-engineering-intern-at-echostar-corporation-01a27a74-620b-79c9-b118-a7093bbdf693?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | EchoStar Corporation | Englewood, CO | $24/hr - $37/hr | 2026-12-15 |
 | [Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC](https://www.foundrole.com/jobs/embedded-systems-intern-hardware-acceleration-at-infleqtion-01a2783a-80a2-77f2-bfcf-f5b9962f8695?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Infleqtion | Chicago, IL | $35/hr | 2026-12-15 |
 | [Instrumentation, Electrical, and Controls (IE&C) Engineering Intern](https://www.foundrole.com/jobs/instrumentation-electrical-controls-engineering-intern-at-salas-obrien-01a20f88-7d9b-7e80-adfd-0d00aaa5fd69?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Salas O'Brien | Decatur, AL | $22/hr - $28/hr | 2026-12-14 |
 | [2027 Technical Intern - Midstream Instrumentation & Electrical Technician](https://www.foundrole.com/jobs/technical-intern-midstream-instrumentation-and-electrical-technician-at-phillips-66-01a23783-d3c1-7de2-91b0-5792b1032875?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Phillips 66 | Odessa, TX | $24.94/hr | 2026-12-12 |
@@ -37,7 +36,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Electrical Engineering Intern](https://www.foundrole.com/jobs/electrical-engineering-intern-at-new-york-power-authority-01a1b996-b9f4-7bf3-b690-2dbd71a198d8?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | New York Power Authority | Massena, IA | $16.5/hr | 2026-12-06 |
 | [Intern, Electrical Engineering](https://www.foundrole.com/jobs/intern-electrical-engineering-at-rockwell-automation-01a24a9c-8fd8-7e22-9cb3-4db98fb943cb?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Rockwell Automation | Chelmsford, MA | $22/hr - $32/hr | 2026-12-06 |
 | [Co-op, Electrical Engineering](https://www.foundrole.com/jobs/co-op-electrical-engineering-at-knorr-bremse-global-care-north-america-01a0df38-e18a-76a4-8912-5a48dd253c21?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Knorr-Bremse Global Care North America | Avon, OH | $19/hr - $26/hr | 2026-12-05 |
-| [Intern, Hardware / Systems Engineer](https://www.foundrole.com/jobs/intern-hardware-systems-engineer-at-spx-technologies-01a23c2e-daac-7dcc-8bdb-15c31500d9a8?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | SPX Technologies | Fremont, CA | $25/hr - $30/hr | 2026-12-02 |
 
 ## Mechanical
 
@@ -64,15 +62,12 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Civil/Structural Intern](https://www.foundrole.com/jobs/civil-structural-intern-at-new-york-power-authority-01a1b996-b9ee-7ca7-8a25-13a871d3e93e?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | New York Power Authority | Massena, IA | $16.5/hr | 2026-12-06 |
 | [Civil/Structural Engineering Intern](https://www.foundrole.com/jobs/civil-structural-engineering-intern-at-new-york-power-authority-01a1b996-b9ed-7c5c-b515-2b2cfdec3f22?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | New York Power Authority | White Plains, NY | $18/hr | 2026-12-06 |
 | [Civil Engineering Intern](https://www.foundrole.com/jobs/civil-engineering-intern-at-trc-companies-01a242ec-d73f-79c8-a195-e233e436a0ce?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | TRC Companies | Austin, TX | $20/hr - $28/hr | 2026-12-04 |
-| [Structural Engineering Intern](https://www.foundrole.com/jobs/structural-engineering-intern-at-coffman-engineers-01a23d5f-97cf-7e19-a0b6-5ed78d49e1e3?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Coffman Engineers | Spokane, WA | $23/hr - $25/hr | 2026-12-03 |
-| [2027 Structural Engineer Summer Internship - Current Juniors](https://www.foundrole.com/jobs/structural-engineer-summer-internship-current-juniors-at-kpff-consulting-engineers-01a1a2b9-fdea-7b57-b8c9-c619bf7afdb7?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | KPFF Consulting Engineers | Irvine, CA | $29.5/hr | 2026-12-02 |
-| [Civil Engineering Intern](https://www.foundrole.com/jobs/civil-engineering-intern-at-kimley-horn-01a20fc8-a533-7994-8c7c-062d256f1c06?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Kimley-Horn | Denver, CO | $30/hr - $31/hr | 2026-12-02 |
-| [2027 Structural Engineer Summer Internship - Seniors and MS Students](https://www.foundrole.com/jobs/structural-engineer-summer-internship-seniors-ms-students-at-kpff-consulting-engineers-01a1a2b9-fdee-712f-a7dd-2669dc8d9497?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | KPFF Consulting Engineers | Los Angeles, CA | $31.5/hr | 2026-12-02 |
 
 ## Other engineering
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Systems Engineer (Design) - Intern](https://www.foundrole.com/jobs/systems-engineer-design-intern-at-lockheed-martin-01a281f4-0abd-7ee5-a2a7-d09216c8bee0?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Moorestown, NJ | $22.66/hr - $31.67/hr | 2026-12-16 |
 | [Production Engineering Co-op](https://www.foundrole.com/jobs/production-engineering-co-op-at-johnson-and-johnson-01a27dcf-4728-77bf-939e-b72a179164ac?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Johnson & Johnson | Danvers, MA | $23.5/hr - $52.5/hr | 2026-12-16 |
 | [National Security Engineering Division (NSED) Graduate Intern - Summer 2027](https://www.foundrole.com/jobs/national-security-engineering-division-graduate-intern-at-lawrence-livermore-national-laboratory-01a27c52-6f6d-7b1e-ba74-9363df04c26f?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lawrence Livermore National Laboratory | Livermore, CA | $6.8K/mo - $8.2K/mo | 2026-12-15 |
 | [Industrial Engineering Intern - Summer 2027 (Kennebunk, ME, US, 04043)](https://www.foundrole.com/jobs/industrial-engineering-intern-at-corning-01a277f0-5591-70a3-a27c-243826eda0bd?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Corning | Kennebunk, ME | $1.6K/wk - $3.2K/wk | 2026-12-14 |
@@ -114,9 +109,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Construction Engineering Intern - Summer 2027](https://www.foundrole.com/jobs/construction-engineering-intern-at-wsp-global-01a2434f-520e-7363-908d-6fd24be99690?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP Global | West Palm Beach, FL | $23.03/hr - $29.96/hr | 2026-12-04 |
 | [Engineering Technician Intern](https://www.foundrole.com/jobs/engineering-technician-intern-at-black-and-veatch-01a1fa8f-4122-7f11-b838-b4e4709ef178?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Black & Veatch | Houston, TX | $14.16/hr - $31.02/hr | 2026-12-04 |
 | [2027 Summer Intern: Engineering - Utility Automation](https://www.foundrole.com/jobs/summer-intern-engineering-utility-automation-at-hubbell-01a0b3c9-6fb1-7189-8c7a-fe9f8dcd5008?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Hubbell | Boonton, NJ | $22.5/hr - $29/hr | 2026-12-04 |
-| [Systems Engineer Intern](https://www.foundrole.com/jobs/systems-engineer-intern-at-lockheed-martin-01a238bd-537c-77b7-89fd-b3d940932ab9?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Huntsville, AL | $20.14/hr - $28.15/hr | 2026-12-02 |
-| [Summer Intern - Biomedical Engineering](https://www.foundrole.com/jobs/summer-intern-biomedical-engineering-at-quest-diagnostics-01a238eb-1ff2-7205-b7ea-6a1be4d17f87?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Quest Diagnostics | Lenexa, KS | $20/hr | 2026-12-02 |
-| [HSE Engineering Intern (Bachelor's)](https://www.foundrole.com/jobs/hse-engineering-intern-at-honeywell-01a2397f-e774-7ff9-8ef1-e5601668f8d7?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Honeywell | Muncie, IN | $20/hr | 2026-12-02 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships), a job search service. A bot updates this list from employers' own career sites.
 
