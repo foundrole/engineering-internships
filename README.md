@@ -1,11 +1,11 @@
 # Summer 2027 engineering internships in the US
 
-Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 53. Each role opens its job page on FoundRole.
+Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 54. Each role opens its job page on FoundRole.
 
-## Browse 53 jobs by category
+## Browse 54 jobs by category
 
 - [Electrical and hardware](#electrical-and-hardware): 9
-- [Mechanical](#mechanical): 1
+- [Mechanical](#mechanical): 2
 - [Civil and structural](#civil-and-structural): 5
 - [Other engineering](#other-engineering): 38
 
@@ -38,6 +38,7 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Mechanical Engineering Intern - Summer 2027](https://us.foundrole.com/jobs/mechanical-engineering-intern-at-wsp-global-01a2a50d-017e-7120-86bd-0cd9446fe1d5?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP Global | Milwaukee, WI | $23.03/hr - $29.96/hr | 2026-12-23 |
 | [Mechanical Engineering Internship/Co-Op](https://www.foundrole.com/jobs/mechanical-engineering-internship-co-op-at-setpoint-medical-01a28fd0-e177-7d1b-9d67-064c4b1ca156?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | SetPoint Medical | Valencia, CA | $24/hr - $27/hr | 2026-12-19 |
 
 ## Civil and structural
@@ -54,6 +55,7 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Systems Engineer Intern](https://us.foundrole.com/jobs/systems-engineer-intern-at-lockheed-martin-01a2a484-211d-7cbc-9d3d-38503f9e7c49?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Sunnyvale, CA | $25.18/hr - $35.19/hr | 2026-12-23 |
 | [Summer Engineering Intern](https://us.foundrole.com/jobs/summer-engineering-intern-at-pennsylvania-turnpike-commission-01a24b87-7804-7379-aa14-44fae983c047?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Pennsylvania Turnpike Commission | Pittston, PA | $20/hr | 2026-12-23 |
 | [Summer Engineering Intern](https://us.foundrole.com/jobs/summer-engineering-intern-at-pennsylvania-turnpike-commission-01a24b87-717d-72ab-b98e-cc3be6b9fc86?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Pennsylvania Turnpike Commission | King Of Prussia, PA | $20/hr | 2026-12-23 |
 | [Summer Engineering Intern](https://us.foundrole.com/jobs/summer-engineering-intern-at-pennsylvania-turnpike-commission-01a24b87-89f7-78a4-90d9-e664ed5c38e4?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Pennsylvania Turnpike Commission | New Stanton, PA | $20/hr | 2026-12-23 |
@@ -91,7 +93,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Engineering & Delivery Optimization Co-op Intern](https://www.foundrole.com/jobs/engineering-and-delivery-optimization-co-op-intern-at-kion-group-01a268df-601d-7890-a23a-d5f367b6d35e?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | KION Group | Grand Rapids, MI | $19/hr - $23/hr | 2026-12-12 |
 | [High School Intern (WA) - Engineering (US Persons)](https://www.foundrole.com/jobs/high-school-intern-engineering-at-honeywell-aerospace-01a266f4-873f-7c20-a5fc-75018890ab2e?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Honeywell Aerospace | Redmond, WA | $18/hr - $22/hr | 2026-12-11 |
 | [Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture, Construction Management, Project Management, and Land Surveying – Public Works (5380) (5381) (5382)](https://www.foundrole.com/jobs/student-intern-program-engineering-architecture-landscape-architecture-construction-management-project-management-land-surveying-public-works-at-city-and-county-of-san-francisco-01a267c8-1a4c-7ce2-a11e-66e5fb0011f2?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | City and County of San Francisco | San Francisco, CA | $38K/yr - $42.7K/yr | 2026-12-11 |
-| [SDS Engineering and Store Delivery Improvement Intern](https://www.foundrole.com/jobs/sds-engineering-store-delivery-improvement-intern-at-sheetz-01a261c1-f53e-7be2-ac98-dd67040fd8f3?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Sheetz | Findlay, OH | $17.5/hr - $22.5/hr | 2026-12-10 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships), a job search service. A bot updates this list from employers' own career sites.
 
