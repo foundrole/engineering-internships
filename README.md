@@ -1,12 +1,12 @@
 # Summer 2027 engineering internships in the US
 
-Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 54. Each role opens its job page on FoundRole.
+Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 52. Each role opens its job page on FoundRole.
 
-## Browse 54 jobs by category
+## Browse 52 jobs by category
 
-- [Electrical and hardware](#electrical-and-hardware): 9
+- [Electrical and hardware](#electrical-and-hardware): 8
 - [Mechanical](#mechanical): 2
-- [Civil and structural](#civil-and-structural): 5
+- [Civil and structural](#civil-and-structural): 4
 - [Other engineering](#other-engineering): 38
 
 ## More on FoundRole
@@ -32,7 +32,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Electrical Engineer (Power Design) - Intern](https://www.foundrole.com/jobs/electrical-engineer-power-design-intern-at-lockheed-martin-01a2865f-9493-7bca-87a2-9592cc544aa4?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Liverpool, NY | $20.14/hr - $28.15/hr | 2026-12-17 |
 | [Instrumentation, Electrical, and Controls (IE&C) Engineering Intern](https://www.foundrole.com/jobs/instrumentation-electrical-controls-engineering-intern-at-salas-obrien-01a20f88-7d9b-7e80-adfd-0d00aaa5fd69?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Salas O'Brien | Decatur, AL | $22/hr - $28/hr | 2026-12-14 |
 | [2027 Technical Intern - Midstream Instrumentation & Electrical Technician](https://www.foundrole.com/jobs/technical-intern-midstream-instrumentation-and-electrical-technician-at-phillips-66-01a23783-d3c1-7de2-91b0-5792b1032875?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Phillips 66 | Odessa, TX | $24.94/hr | 2026-12-12 |
-| [Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo](https://www.foundrole.com/jobs/application-specific-integrated-circut-engineer-intern-at-amazon-01a26300-56a3-7599-a0eb-769e786e82d2?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Amazon | San Diego, CA | $110.3K/yr | 2026-12-10 |
 
 ## Mechanical
 
@@ -49,7 +48,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Civil Engineering Intern- Summer 2027](https://www.foundrole.com/jobs/civil-engineering-intern-at-wsp-global-01a25bf0-39be-7423-b020-dcdc11186851?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP Global | Minneapolis, MN | $19/hr - $30/hr | 2026-12-18 |
 | [Civil Engineering Intern, Water/Wastewater](https://www.foundrole.com/jobs/civil-engineering-intern-water-wastewater-at-michael-baker-international-01a27c4e-2388-7997-ab47-664188e88175?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Michael Baker International | Baltimore, MD | $20/hr - $26/hr | 2026-12-15 |
 | [Water Resources Engineering Intern- Summer 2027](https://www.foundrole.com/jobs/water-resources-engineering-intern-at-wsp-global-01a26760-5346-7d77-b821-7a6cc3984f58?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP Global | Baltimore, MD | $19/hr - $20/hr | 2026-12-11 |
-| [Structural Engineering Intern (Part-Time)](https://www.foundrole.com/jobs/structural-engineering-intern-at-fluor-01a2627e-5ef1-7199-b088-2b9969944009?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Fluor | Aliso Viejo, CA | $42K/yr - $72K/yr | 2026-12-10 |
 
 ## Other engineering
 
