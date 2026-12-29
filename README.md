@@ -1,10 +1,10 @@
 # Summer 2027 engineering internships in the US
 
-Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 34. Each role opens its job page on FoundRole.
+Mechanical, electrical, hardware, civil and other engineering internships and co-ops in the United States, taken from employers' own career sites and updated daily. Software roles are not included, and neither are titles that name another term or a year other than 2027. Jobs added in the last 14 days, newest first: 32. Each role opens its job page on FoundRole.
 
-## Browse 34 jobs by category
+## Browse 32 jobs by category
 
-- [Electrical and hardware](#electrical-and-hardware): 7
+- [Electrical and hardware](#electrical-and-hardware): 5
 - [Mechanical](#mechanical): 2
 - [Civil and structural](#civil-and-structural): 3
 - [Other engineering](#other-engineering): 22
@@ -27,16 +27,14 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Intern, Electrical Engineering (Thermal)](https://us.foundrole.com/jobs/intern-electrical-engineering-thermal-at-invenergy-01a2adc0-055b-7193-92ae-3b5945cb9a41?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Invenergy | Chicago, IL | $22/hr - $27/hr | 2026-12-25 |
 | [FPGA Design or Verification Intern - Graduate Student](https://us.foundrole.com/jobs/fpga-design-verification-intern-graduate-student-at-lockheed-martin-01a2a273-64bb-73b6-94f3-53047abb1670?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Sunnyvale, CA | $33.51/hr - $44.19/hr | 2026-12-23 |
 | [Electrical Engineering Internship/Co-Op](https://www.foundrole.com/jobs/electrical-engineering-internship-co-op-at-setpoint-medical-01a28fd0-e179-7bfb-9a5a-416b0a6f79ba?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | SetPoint Medical | Valencia, CA | $24/hr - $27/hr | 2026-12-19 |
-| [Electrical Engineering Intern - Summer 2027](https://www.foundrole.com/jobs/electrical-engineering-intern-at-wsp-global-01a28b08-6013-79b0-95c0-eca77c319875?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP Global | New York, NY | $24.76/hr - $32.22/hr | 2026-12-18 |
 | [Radiation-Hardened Electronics Simulation Intern - Summer 2027](https://www.foundrole.com/jobs/radiation-hardened-electronics-simulation-intern-at-idaho-national-laboratory-01a28b6e-0556-7024-b8d6-3d5430f27204?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Idaho National Laboratory | Idaho Falls, ID | $35.34/hr - $37.73/hr | 2026-12-18 |
 | [Electrical Engineer (Power Design) - Intern](https://www.foundrole.com/jobs/electrical-engineer-power-design-intern-at-lockheed-martin-01a2865f-9493-7bca-87a2-9592cc544aa4?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Liverpool, NY | $20.14/hr - $28.15/hr | 2026-12-17 |
-| [Instrumentation, Electrical, and Controls (IE&C) Engineering Intern](https://www.foundrole.com/jobs/instrumentation-electrical-controls-engineering-intern-at-salas-obrien-01a20f88-7d9b-7e80-adfd-0d00aaa5fd69?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Salas O'Brien | Decatur, AL | $22/hr - $28/hr | 2026-12-14 |
 
 ## Mechanical
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Mechanical Engineering Intern - Summer 2027](https://us.foundrole.com/jobs/mechanical-engineering-intern-at-wsp-global-01a2a50d-017e-7120-86bd-0cd9446fe1d5?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP Global | Milwaukee, WI | $23.03/hr - $29.96/hr | 2026-12-23 |
+| [Mechanical Engineering Intern - Summer 2027](https://us.foundrole.com/jobs/mechanical-engineering-intern-at-wsp-global-01a2a50d-017e-7120-86bd-0cd9446fe1d5?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP | Milwaukee, WI | $23.03/hr - $29.96/hr | 2026-12-23 |
 | [Mechanical Engineering Internship/Co-Op](https://www.foundrole.com/jobs/mechanical-engineering-internship-co-op-at-setpoint-medical-01a28fd0-e177-7d1b-9d67-064c4b1ca156?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | SetPoint Medical | Valencia, CA | $24/hr - $27/hr | 2026-12-19 |
 
 ## Civil and structural
@@ -44,13 +42,14 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | [Civil Engineering Intern](https://us.foundrole.com/jobs/civil-engineering-intern-at-ardurra-01a25e79-dd94-7c00-8c86-1ca71274f038?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Ardurra | Secaucus, NJ | $20/hr - $25/hr | 2026-12-21 |
-| [Civil Engineering Intern- Summer 2027](https://www.foundrole.com/jobs/civil-engineering-intern-at-wsp-global-01a25bf0-39be-7423-b020-dcdc11186851?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP Global | Minneapolis, MN | $19/hr - $30/hr | 2026-12-18 |
+| [Civil Engineering Intern- Summer 2027](https://www.foundrole.com/jobs/civil-engineering-intern-at-wsp-global-01a25bf0-39be-7423-b020-dcdc11186851?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | WSP | Minneapolis, MN | $19/hr - $30/hr | 2026-12-18 |
 | [Civil Engineering Intern, Water/Wastewater](https://www.foundrole.com/jobs/civil-engineering-intern-water-wastewater-at-michael-baker-international-01a27c4e-2388-7997-ab47-664188e88175?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Michael Baker International | Baltimore, MD | $20/hr - $26/hr | 2026-12-15 |
 
 ## Other engineering
 
 | Role | Company | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [Fire Protection Engineering Intern](https://us.foundrole.com/jobs/fire-protection-engineering-intern-at-coffman-engineers-01a2bd95-458c-759e-b4f2-58b390974c11?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Coffman Engineers | Oakland, CA | $23/hr - $30/hr | 2026-12-28 |
 | [Engineering Intern](https://us.foundrole.com/jobs/engineering-intern-at-marmon-holdings-01a2bab0-fd86-73cb-9303-51636b418a86?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Marmon Holdings | Hartselle, AL | $23/hr - $27/hr | 2026-12-27 |
 | [Engineering Intern](https://us.foundrole.com/jobs/engineering-intern-at-clear-secure-01a2b5d9-52f2-7cdf-b783-83d2a629b718?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Clear Secure | New York, NY | $50/hr | 2026-12-26 |
 | [R&D Pilot Manufacturing Engineer Co-Op](https://us.foundrole.com/jobs/r-and-d-pilot-manufacturing-engineer-co-op-at-heraeus-01a2a928-7dd7-722d-8020-e52b3ec63476?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Heraeus | Fridley, MN | $20/hr - $26/hr | 2026-12-24 |
@@ -59,7 +58,7 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Summer Engineering Intern](https://us.foundrole.com/jobs/summer-engineering-intern-at-pennsylvania-turnpike-commission-01a24b87-717d-72ab-b98e-cc3be6b9fc86?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Pennsylvania Turnpike Commission | King Of Prussia, PA | $20/hr | 2026-12-23 |
 | [Summer Engineering Intern](https://us.foundrole.com/jobs/summer-engineering-intern-at-pennsylvania-turnpike-commission-01a24b87-89f7-78a4-90d9-e664ed5c38e4?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Pennsylvania Turnpike Commission | New Stanton, PA | $20/hr | 2026-12-23 |
 | [Intern- Global Facilities and Engineering (GFE), ONSITE, Fremont CA](https://us.foundrole.com/jobs/intern-global-facilities-engineering-at-boehringer-ingelheim-01a25c2a-c152-7d81-9526-f13161be8774?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Boehringer Ingelheim | Fremont, CA | $24/hr - $30/hr | 2026-12-22 |
-| [Intern, Manufacturing Engineer](https://us.foundrole.com/jobs/intern-manufacturing-engineer-at-grain-01a1a6ae-3e80-7445-8350-4157693a2cef?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Grain | Paris, IL | $20/hr - $22/hr | 2026-12-20 |
+| [Intern, Manufacturing Engineer](https://us.foundrole.com/jobs/intern-manufacturing-engineer-at-grain-01a1a6ae-3e80-7445-8350-4157693a2cef?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Grain & Protein Technologies | Assumption, IL | $20/hr - $22/hr | 2026-12-20 |
 | [Product Design Engineer Intern](https://us.foundrole.com/jobs/product-design-engineer-intern-at-ngksparkplugs-01a28d08-7d58-70c7-ab4d-4fc2f5fd4c02?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Ngksparkplugs | Wixom, MI | $17/hr - $24/hr | 2026-12-19 |
 | [Manufacturing Engineer Intern - Summer 2027](https://www.foundrole.com/jobs/manufacturing-engineer-intern-at-ingersoll-rand-01a0eeda-e0f2-79f5-8001-d33e940119e4?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Ingersoll Rand | Sedalia, MO | $25/hr - $30/hr | 2026-12-19 |
 | [Manufacturing Engineer Intern Project 2](https://www.foundrole.com/jobs/manufacturing-engineer-intern-project-2-at-ingersoll-rand-01a0eeda-e0fa-7049-8f2c-ccc02d7a10f8?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Ingersoll Rand | Sedalia, MO | $25/hr - $30/hr | 2026-12-19 |
@@ -72,7 +71,6 @@ See more [engineering internships on FoundRole](https://www.foundrole.com/jobs?q
 | [Engineering Internship Opportunities (2027)](https://www.foundrole.com/jobs/engineering-internship-opportunities-at-umbra-01a2868a-f7f6-73a8-a894-0892ecc2201d?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Umbra | Arlington, VA | $30/hr - $40/hr | 2026-12-17 |
 | [Systems Engineer (Design) - Intern](https://www.foundrole.com/jobs/systems-engineer-design-intern-at-lockheed-martin-01a281f4-0abd-7ee5-a2a7-d09216c8bee0?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lockheed Martin | Moorestown, NJ | $22.66/hr - $31.67/hr | 2026-12-16 |
 | [National Security Engineering Division (NSED) Graduate Intern - Summer 2027](https://www.foundrole.com/jobs/national-security-engineering-division-graduate-intern-at-lawrence-livermore-national-laboratory-01a27c52-6f6d-7b1e-ba74-9363df04c26f?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Lawrence Livermore National Laboratory | Livermore, CA | $6.8K/mo - $8.2K/mo | 2026-12-15 |
-| [Industrial Engineering Intern - Summer 2027 (Kennebunk, ME, US, 04043)](https://www.foundrole.com/jobs/industrial-engineering-intern-at-corning-01a277f0-5591-70a3-a27c-243826eda0bd?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships) | Corning | Kennebunk, ME |  | 2026-12-14 |
 
 Run by [FoundRole](https://www.foundrole.com/?utm_source=github&utm_medium=repo&utm_campaign=us-engineering-internships), a job search service. A bot updates this list from employers' own career sites.
 
